@@ -2,18 +2,18 @@ import java.util.Scanner;
 
 public class Lab5Assignments {
     public static void  main(String[] args) {
-//        int num1 = (int) (Math.random() * 10);   /*Math.random chooses a random value between 0 and 1
-//                 and the multiplied by 10 to become 1-9 ,and then casted to int*/
-//        int num2 = (int) (Math.random() * 10);
-//        System.out.println("what is " + num1 + "+ " + num2 + "?");
-//        int result = num1 + num2;
-//        Scanner sc = new Scanner(System.in);
-//        int answer = sc.nextInt();
-//        while (result != answer) {
-//            System.out.println("Wrong answer, please try again,,What is " + num1 + "+" + num2);
-//            answer = sc.nextInt();
-//        }
-//        System.out.println("You got " + answer);
+       int num1 = (int) (Math.random() * 10);   /*Math.random chooses a random value between 0 and 1
+                and the multiplied by 10 to become 1-9 ,and then casted to int*/
+       int num2 = (int) (Math.random() * 10);
+       System.out.println("what is " + num1 + "+ " + num2 + "?");
+       int result = num1 + num2;
+       Scanner sc = new Scanner(System.in);
+       int answer = sc.nextInt();
+       while (result != answer) {
+           System.out.println("Wrong answer, please try again,,What is " + num1 + "+" + num2);
+           answer = sc.nextInt();
+       }
+       System.out.println("You got " + answer);
 
 
         //ACTIVITY 2
